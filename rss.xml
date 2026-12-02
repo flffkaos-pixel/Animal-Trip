@@ -5,7 +5,42 @@
     <link>https://animal-trip.pages.dev</link>
     <description>반려동물과 함께 떠나는 국내외 여행 정보! 제주도, 부산, 강릉 등 반려견 동반 여행지부터 펫프렌들리 호텔, 펜션, 애견카페까지 한눈에 비교하세요.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 15 Sep 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:00:00 GMT</lastBuildDate>
+  <item>
+    <title>여수 반려동물 동반 여행 가이드 - 펫트래블</title>
+    <link>https://animal-trip.pages.dev/domestic/yeosu.html</link>
+    <description>여수해상케이블카, 돌산공원, 여수해양공원 산책 코스와 클룩 액티비티, 트립닷컴 반려동물 동반 숙소 안내.</description>
+    <guid>https://animal-trip.pages.dev/domestic/yeosu.html</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>통영·거제 반려동물 동반 여행 가이드 - 펫트래블</title>
+    <link>https://animal-trip.pages.dev/domestic/tongyeong-geoje.html</link>
+    <description>통영케이블카, 동피랑 벽화마을, 거제 실외 코스와 지역별 반려동물 동반 숙소 안내.</description>
+    <guid>https://animal-trip.pages.dev/domestic/tongyeong-geoje.html</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>춘천 반려동물 동반 여행 가이드 - 펫트래블</title>
+    <link>https://animal-trip.pages.dev/domestic/chuncheon.html</link>
+    <description>강아지숲, 삼악산 호수 케이블카, 호수 산책 코스와 반려동물 동반 숙소 안내.</description>
+    <guid>https://animal-trip.pages.dev/domestic/chuncheon.html</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>프랑스 반려동물 동반 여행 가이드 - 펫트래블</title>
+    <link>https://animal-trip.pages.dev/overseas/france.html</link>
+    <description>한국 출발 EU 입국 서류와 파리 공원·센강 산책, 클룩 파리 상품과 트립닷컴 동반 숙소 안내.</description>
+    <guid>https://animal-trip.pages.dev/overseas/france.html</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>이탈리아 반려동물 동반 여행 가이드 - 펫트래블</title>
+    <link>https://animal-trip.pages.dev/overseas/italy.html</link>
+    <description>한국 출발 EU 입국 서류와 로마 공원·골목 산책, 클룩 로마 상품과 트립닷컴 동반 숙소 안내.</description>
+    <guid>https://animal-trip.pages.dev/overseas/italy.html</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+  </item>
   <item>
     <title>부산 - 펫트래블</title>
     <link>https://animal-trip.pages.dev//domestic/busan.html</link>
@@ -115,9 +150,9 @@
     <guid>https://animal-trip.pages.dev//domestic/yangyang.html</guid>
   </item>
   <item>
-    <title>국내 반려동물 동반 여행지 BEST 15 - 펫트래블</title>
+    <title>국내 반려동물 동반 여행지 BEST 18 - 펫트래블</title>
     <link>https://animal-trip.pages.dev//domestic.html</link>
-    <description>제주도, 부산, 강릉, 서울, 경주 등 국내 반려동물 동반 여행지 15곳! 펫프렌들리 숙소, 애견카페, 반려견 동반 관광지 정보를 상세하게 소개합니다.</description>
+    <description>제주도, 부산, 강릉, 서울, 경주 등 국내 반려동물 동반 여행지 18곳! 펫프렌들리 숙소, 애견카페, 반려견 동반 관광지 정보를 상세하게 소개합니다.</description>
     <guid>https://animal-trip.pages.dev//domestic.html</guid>
   </item>
   <item>
@@ -181,7 +216,7 @@
     <guid>https://animal-trip.pages.dev//overseas/vietnam.html</guid>
   </item>
   <item>
-    <title>해외 반려동물 동반 여행지 9개국 - 펫트래블</title>
+    <title>해외 반려동물 동반 여행지 12곳 - 펫트래블</title>
     <link>https://animal-trip.pages.dev//overseas.html</link>
     <description>일본, 태국, 대만, 베트남, 싱가포르, 유럽, 미국까지! 반려동물과 함께하는 해외여행 국가별 가이드를 확인하세요.</description>
     <guid>https://animal-trip.pages.dev//overseas.html</guid>

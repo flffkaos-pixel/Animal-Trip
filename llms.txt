@@ -4,7 +4,7 @@
 
 Canonical URL: https://animal-trip.pages.dev
 Language: ko
-Last-Updated: 2026-09-18
+Last-Updated: 2026-12-02
 
 ## 주요 페이지
 - https://animal-trip.pages.dev/ : 펫트래블 홈 — 국내외 반려동물 동반 여행지 소개
@@ -34,6 +34,9 @@ Last-Updated: 2026-09-18
 - https://animal-trip.pages.dev/domestic/jeonju.html : 전주
 - https://animal-trip.pages.dev/domestic/cheongpung.html : 청풍
 - https://animal-trip.pages.dev/domestic/muju.html : 무주
+- https://animal-trip.pages.dev/domestic/yeosu.html : 여수
+- https://animal-trip.pages.dev/domestic/tongyeong-geoje.html : 통영·거제
+- https://animal-trip.pages.dev/domestic/chuncheon.html : 춘천
 - https://animal-trip.pages.dev/domestic/pet-accommodations.html : 반려동물 동반 숙소
 - https://animal-trip.pages.dev/domestic/pet-attractions.html : 반려동물 동반 관광지
 - https://animal-trip.pages.dev/domestic/pet-cafe-restaurants.html : 애견동반 카페·식당
@@ -48,4 +51,6 @@ Last-Updated: 2026-09-18
 - https://animal-trip.pages.dev/overseas/hawaii.html : 하와이
 - https://animal-trip.pages.dev/overseas/guam-saipan.html : 괌·사이판
 - https://animal-trip.pages.dev/overseas/europe.html : 유럽
+- https://animal-trip.pages.dev/overseas/france.html : 프랑스
+- https://animal-trip.pages.dev/overseas/italy.html : 이탈리아
 - https://animal-trip.pages.dev/overseas/usa-canada.html : 미국·캐나다

@@ -3,19 +3,19 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>해외 반려동물 동반 여행지 9개국 - 펫트래블</title>
+<title>해외 반려동물 동반 여행지 12곳 - 펫트래블</title>
 <meta name="description" content="일본, 태국, 대만, 베트남, 싱가포르, 유럽, 미국까지! 반려동물과 함께하는 해외여행 국가별 가이드를 확인하세요.">
 <meta name="keywords" content="반려동물해외여행,펫프렌들리,반려견동반해외여행,일본애견동반,태국펫여행,유럽반려동물,검역규정">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://animal-trip.pages.dev/overseas.html">
 <meta property="og:type" content="website">
-<meta property="og:title" content="해외 반려동물 동반 여행지 9개국 - 펫트래블">
+<meta property="og:title" content="해외 반려동물 동반 여행지 12곳 - 펫트래블">
 <meta property="og:description" content="일본, 대만, 태국, 유럽까지! 반려동물과 해외여행을 위한 국가별 입국 규정, 추천 숙소, 준비 서류 정보를 제공합니다.">
 <meta property="og:url" content="https://animal-trip.pages.dev/overseas.html">
 <meta property="og:site_name" content="펫트래블">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="해외 반려동물 동반 여행지 9개국 - 펫트래블">
+<meta name="twitter:title" content="해외 반려동물 동반 여행지 12곳 - 펫트래블">
 <meta name="twitter:description" content="반려동물과 해외여행! 국가별 검역 규정, 펫프렌들리 호텔, 필수 서류 정보를 확인하세요.">
 <meta name="google-site-verification" content="90ObN9YY1jH6ZHRfL3tGx5HvKoHC8boT6jdFhbSe80s">
 <meta name="naver-site-verification" content="c5eea983143a5067e8ba57a5ebcd85c50c1d18c7">
@@ -170,7 +170,7 @@ body { background-color: #f6faff; font-family: 'Quicksand', sans-serif; overflow
 <main class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-8 md:py-12">
 <div class="max-w-container mx-auto px-5 md:px-8 pt-8"><a href="guides/overseas-pet-travel.html" class="squishy-button no-underline flex items-center gap-4 bg-primary-container/60 border border-primary/20 rounded-xl p-5 md:p-6"><span aria-hidden="true" class="material-symbols-outlined text-primary text-4xl">flight_takeoff</span><span><span class="block text-headline-md font-bold text-deep-forest">반려동물 해외여행 준비 가이드 (2026 최신)</span><span class="block text-body-md text-on-surface-variant">검역·서류·항공사·KTX까지 출발 전 체크리스트 보기</span></span></a></div>
 
-<section class="mb-12 md:mb-16 text-center md:text-left relative">
+<section class="mb-12 md:mb-16 text-center md:text-left relative overflow-hidden">
   <div class="absolute -top-20 -right-20 w-64 h-64 bg-primary-container/20 blur-3xl rounded-full -z-10"></div>
   <div class="absolute -bottom-10 -left-10 w-48 h-48 bg-secondary-container/30 blur-3xl rounded-full -z-10"></div>
   <h1 class="text-headline-xl font-headline-xl text-deep-forest mb-4">
@@ -178,25 +178,26 @@ body { background-color: #f6faff; font-family: 'Quicksand', sans-serif; overflow
   </h1>
   <p class="text-body-lg font-body-lg text-on-surface-variant max-w-2xl mb-8">
     반려동물과 함께 떠나는 해외여행!<br class="hidden md:block"/>
-    9개 국가별 펫프렌들리 정보를 확인하세요.
+    12개 국가·권역별 펫프렌들리 정보를 확인하세요.
   </p>
-  <div class="flex flex-wrap gap-3 items-center justify-center md:justify-start">
-    <button class="squishy-button px-6 py-3 rounded-full bg-primary text-on-primary font-bold flex items-center gap-2 floating-shadow" onclick="filterOverseas('all')">
+  <div class="flex flex-wrap gap-3 items-center justify-center md:justify-start" aria-label="해외 여행지 지역 필터">
+    <button data-filter="all" aria-pressed="true" class="squishy-button px-6 py-3 rounded-full bg-primary text-on-primary font-bold flex items-center gap-2 floating-shadow" onclick="filterOverseas('all')">
       <span aria-hidden="true" class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">explore</span>
       전체보기
     </button>
-    <button onclick="filterOverseas('asia')" class="squishy-button px-6 py-3 rounded-full bg-surface-container-lowest border-2 border-primary-container/30 text-on-surface-variant font-semibold hover:border-primary-container transition-all">
+    <button data-filter="asia" aria-pressed="false" onclick="filterOverseas('asia')" class="squishy-button px-6 py-3 rounded-full bg-surface-container-lowest border-2 border-primary-container/30 text-on-surface-variant font-semibold hover:border-primary-container transition-all">
       <span aria-hidden="true" class="material-symbols-outlined text-[18px]">public</span> 아시아
     </button>
-    <button onclick="filterOverseas('america')" class="squishy-button px-6 py-3 rounded-full bg-surface-container-lowest border-2 border-primary-container/30 text-on-surface-variant font-semibold hover:border-primary-container transition-all">
+    <button data-filter="america" aria-pressed="false" onclick="filterOverseas('america')" class="squishy-button px-6 py-3 rounded-full bg-surface-container-lowest border-2 border-primary-container/30 text-on-surface-variant font-semibold hover:border-primary-container transition-all">
       <span aria-hidden="true" class="material-symbols-outlined text-[18px]">flight</span> 미주·대양주
     </button>
-    <button onclick="filterOverseas('europe')" class="squishy-button px-6 py-3 rounded-full bg-surface-container-lowest border-2 border-primary-container/30 text-on-surface-variant font-semibold hover:border-primary-container transition-all">
+    <button data-filter="europe" aria-pressed="false" onclick="filterOverseas('europe')" class="squishy-button px-6 py-3 rounded-full bg-surface-container-lowest border-2 border-primary-container/30 text-on-surface-variant font-semibold hover:border-primary-container transition-all">
       <span aria-hidden="true" class="material-symbols-outlined text-[18px]">flight</span> 유럽
     </button>
   </div>
 </section>
 
+<h2 class="sr-only">국가·권역별 해외 여행지</h2>
 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8 mb-16">
 
 <article class="glass-card rounded-xl overflow-hidden floating-shadow border border-white/30 group" data-region="asia">
@@ -269,6 +270,28 @@ body { background-color: #f6faff; font-family: 'Quicksand', sans-serif; overflow
   </a>
 </article>
 
+<article class="glass-card rounded-xl overflow-hidden floating-shadow border border-white/30 group" data-region="europe">
+  <a href="overseas/france.html" class="block relative overflow-hidden">
+    <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=500&h=350&fit=crop" alt="프랑스 파리 에펠탑과 센강 주변 풍경" loading="lazy" class="w-full aspect-[4/3] object-cover group-hover:scale-105 transition-transform duration-500">
+    <span class="absolute top-4 left-4 bg-primary-container text-on-primary-container px-3 py-1 rounded-full text-label-sm font-label-sm">NEW</span>
+    <div class="absolute inset-0 bg-gradient-to-t from-deep-forest/80 via-deep-forest/20 to-transparent"></div>
+    <div class="absolute bottom-0 left-0 right-0 p-5">
+      <h3 class="text-headline-md font-headline-md text-white drop-shadow-lg">프랑스</h3>
+    </div>
+  </a>
+</article>
+
+<article class="glass-card rounded-xl overflow-hidden floating-shadow border border-white/30 group" data-region="europe">
+  <a href="overseas/italy.html" class="block relative overflow-hidden">
+    <img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=500&h=350&fit=crop" alt="이탈리아 로마 콜로세움과 고대 유적 풍경" loading="lazy" class="w-full aspect-[4/3] object-cover group-hover:scale-105 transition-transform duration-500">
+    <span class="absolute top-4 left-4 bg-primary-container text-on-primary-container px-3 py-1 rounded-full text-label-sm font-label-sm">NEW</span>
+    <div class="absolute inset-0 bg-gradient-to-t from-deep-forest/80 via-deep-forest/20 to-transparent"></div>
+    <div class="absolute bottom-0 left-0 right-0 p-5">
+      <h3 class="text-headline-md font-headline-md text-white drop-shadow-lg">이탈리아</h3>
+    </div>
+  </a>
+</article>
+
 <article class="glass-card rounded-xl overflow-hidden floating-shadow border border-white/30 group" data-region="america">
   <a href="overseas/usa-canada.html" class="block relative overflow-hidden">
     <img src="https://images.unsplash.com/photo-1503919545889-aef636e10ad4?w=500&h=350&fit=crop" alt="미국 요세미티 국립공원" loading="lazy" class="w-full aspect-[4/3] object-cover group-hover:scale-105 transition-transform duration-500">
@@ -301,6 +324,20 @@ body { background-color: #f6faff; font-family: 'Quicksand', sans-serif; overflow
 
 </div>
 
+<section class="bg-primary text-on-primary rounded-xl p-8 md:p-14 relative overflow-hidden mb-8" aria-labelledby="overseas-booking">
+  <div class="relative z-10 max-w-3xl">
+    <span class="text-label-sm font-label-sm text-primary-container">제휴 예약 링크</span>
+    <h2 id="overseas-booking" class="text-headline-lg md:text-headline-xl font-headline-xl mt-2 mb-4">해외 액티비티와 숙소 비교하기</h2>
+    <p class="text-body-lg font-body-lg text-primary-container mb-7">Klook에서 목적지별 상품을 찾고, Trip.com에서 숙소와 항공권을 비교해 보세요. 해외여행은 검역·항공사 규정을 먼저 확인한 뒤 예약해야 합니다.</p>
+    <div class="flex flex-col sm:flex-row gap-4">
+      <a href="https://affiliate.klook.com/redirect/?aid=123697&amp;aff_adid=1431940&amp;campaign=overseas-list-2026" target="_blank" rel="nofollow sponsored noopener noreferrer" data-affiliate="klook" data-destination="overseas-list" class="squishy-button bg-white text-primary px-7 py-3.5 rounded-full font-bold shadow-lg inline-flex items-center justify-center gap-2 no-underline"><span aria-hidden="true" class="material-symbols-outlined">confirmation_number</span>Klook 해외 여행 상품</a>
+      <a href="https://kr.trip.com/?Allianceid=6893223&amp;SID=317903363&amp;trip_sub1=overseas-list&amp;trip_sub3=D19823778" target="_blank" rel="nofollow sponsored noopener noreferrer" data-affiliate="tripcom" data-destination="overseas-list" class="squishy-button bg-primary-container text-on-primary-container px-7 py-3.5 rounded-full font-bold shadow-lg inline-flex items-center justify-center gap-2 no-underline"><span aria-hidden="true" class="material-symbols-outlined">hotel</span>Trip.com 숙소·항공 예약</a>
+    </div>
+    <p class="text-label-sm font-label-sm text-primary-container mt-5 mb-0">제휴 링크를 통한 예약 시 수수료를 받을 수 있습니다. 가격·할인·반려동물 동반 조건은 예약 시점의 정보가 우선입니다.</p>
+  </div>
+  <span aria-hidden="true" class="material-symbols-outlined absolute -right-4 -bottom-8 text-[150px] text-white/10" style="font-variation-settings: 'FILL' 1;">flight_takeoff</span>
+</section>
+
 </main>
 
 <footer class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-10 text-center border-t border-outline-variant">
@@ -309,6 +346,7 @@ body { background-color: #f6faff; font-family: 'Quicksand', sans-serif; overflow
     <span class="text-headline-md font-headline-md text-deep-forest">펫트래블</span>
   </div>
   <p class="text-body-md font-body-md text-on-surface-variant max-w-md mx-auto mb-4">반려동물과 함께하는 행복한 여행을 위한 정보 제공 사이트입니다.</p>
+  <p class="text-label-sm font-label-sm text-on-surface-variant max-w-xl mx-auto mb-4">본 사이트는 Klook·트립닷컴 제휴 링크를 포함하며, 일부 링크를 통한 예약 시 수수료를 받을 수 있습니다.</p>
   <div class="flex justify-center gap-6 mb-4">
     <a href="overseas.html" class="text-label-lg font-label-lg text-primary">해외 여행지</a>
     <a href="privacy.html" class="text-label-lg font-label-lg text-on-surface-variant hover:text-primary">개인정보처리방침</a>
@@ -327,18 +365,15 @@ document.addEventListener('DOMContentLoaded', function() {
 });
 function filterOverseas(region) {
   const cards = document.querySelectorAll('[data-region]');
-  const buttons = document.querySelectorAll('.squishy-button');
-  buttons.forEach(b => {
-    b.classList.remove('bg-primary', 'text-on-primary');
-    b.classList.add('bg-surface-container-lowest', 'text-on-surface-variant');
+  const buttons = document.querySelectorAll('[data-filter]');
+  buttons.forEach(button => {
+    const isActive = button.dataset.filter === region;
+    button.setAttribute('aria-pressed', String(isActive));
+    button.classList.toggle('bg-primary', isActive);
+    button.classList.toggle('text-on-primary', isActive);
+    button.classList.toggle('bg-surface-container-lowest', !isActive);
+    button.classList.toggle('text-on-surface-variant', !isActive);
   });
-  const activeBtn = region === 'all' ? buttons[0] : Array.from(buttons).find(b => b.textContent.includes(
-    region === 'asia' ? '아시아' : region === 'europe' ? '유럽' : '미주'
-  ));
-  if (activeBtn) {
-    activeBtn.classList.remove('bg-surface-container-lowest', 'text-on-surface-variant');
-    activeBtn.classList.add('bg-primary', 'text-on-primary');
-  }
   cards.forEach(card => {
     card.style.display = (region === 'all' || card.dataset.region === region) ? 'block' : 'none';
   });

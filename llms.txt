@@ -4,7 +4,7 @@
 
 Canonical URL: https://animal-trip.pages.dev
 Language: ko
-Last-Updated: 2026-12-02
+Last-Updated: 2026-12-03
 
 ## 주요 페이지
 - https://animal-trip.pages.dev/ : 펫트래블 홈 — 국내외 반려동물 동반 여행지 소개
